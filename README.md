@@ -106,3 +106,23 @@ Tavuk 6'nın S değeri değiştirilmemesine rağmen ölmesi, tavukların önceli
 ## Yapay Zekâ Kullanımı
 
 Projenin kod geliştirme, hata ayıklama ve dokümantasyon aşamalarında ChatGPT desteğinden yararlanılmıştır.
+
+## Simülasyon Görselleri
+
+### Canlı Simülasyon Arayüzü
+
+10 tavuğun yeme, tokluk ve açlık sürelerinin gerçek zamanlı olarak takip edildiği simülasyon ekranı.
+
+![Simülasyon Arayüzü](simulasyon.png)
+
+### Normal Veri Seti Grafiği
+
+90 saniyelik simülasyon sonucunda 10 tavuğun tamamı hayatta kalmıştır.
+
+![Normal Veri Seti](grafik_normal.png)
+
+### Zorlayıcı Veri Seti Grafiği
+
+Açlığa dayanma süreleri değiştirildiğinde 4 tavuk ölmüş, 6 tavuk hayatta kalmıştır.
+
+![Zorlayıcı Veri Seti](grafik_zor.png)
